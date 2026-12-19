@@ -19,7 +19,7 @@ jobs:
 
       - name: Check required files exist
         run: |
-          if [ ! -f "README.md" ]; then
+          if [ ! -f "readme.md" ]; then
             echo "Error: README.md is missing!"
             exit 1
           fi
